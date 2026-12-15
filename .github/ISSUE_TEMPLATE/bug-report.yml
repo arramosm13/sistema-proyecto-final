@@ -1,0 +1,9 @@
+name: Reporte de Error (Bug)
+description: Reportar un fallo detectado en pruebas
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducir el error

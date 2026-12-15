@@ -1,0 +1,9 @@
+name: Gherkin BDD Tests
+on: [push, pull_request]
+jobs:
+  bdd:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar archivos .feature
+        run: cat tests/features/clientes.feature

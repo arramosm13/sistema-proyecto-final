@@ -1,0 +1,13 @@
+name: Historia de Usuario
+description: Plantilla para registrar una Historia de Usuario
+title: "[HU-00X]: "
+labels: ["user-story", "enhancement"]
+body:
+  - type: textarea
+    id: historia
+    attributes:
+      label: Descripción
+      value: |
+        **Como:** Administradora
+        **Quiero:** 
+        **Para:** 
